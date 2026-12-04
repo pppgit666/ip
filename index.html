@@ -874,7 +874,7 @@
                 if (item.currency === '澳門元') {
                   line += `損失 ${displayVal} 澳門元`;
                 } else {
-                  line += `損失 ${displayVal} ${this.getCurrencyName(item)}（約 {this.formatMop(mop)} 澳門元）`;
+                  line += `損失 ${displayVal} ${this.getCurrencyName(item)}（約 ${this.formatMop(mop)} 澳門元）`;
                 }
               } else {
                 line += `沒有損失`;
@@ -893,7 +893,7 @@
                   if (item.currency === '澳門元') {
                     detail += `$${displayVal} 澳門元`;
                   } else {
-                    detail += `$${displayVal} ${this.getCurrencyName(item)}（約 {this.formatMop(mop)} 澳門元）`;
+                    detail += `$${displayVal} ${this.getCurrencyName(item)}（約 ${this.formatMop(mop)} 澳門元）`;
                   }
                 } else {
                   detail += `沒有損失`;
